@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      { "command": "./.cursor/hooks/session-start.sh" }
+    ],
+    "afterAgentResponse": [
+      { "command": "./.cursor/hooks/after-response.sh" }
+    ],
+    "stop": [
+      { "command": "./.cursor/hooks/stop-exit-check.sh", "loop_limit": 3 }
+    ]
+  }
+}

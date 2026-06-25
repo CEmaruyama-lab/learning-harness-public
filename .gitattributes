@@ -1,0 +1,5 @@
+# シェルスクリプトは必ず LF（Windows でも CRLF 化させない＝フック shebang を守る）
+*.sh text eol=lf
+
+# それ以外のテキストは git に正規化を任せる
+* text=auto

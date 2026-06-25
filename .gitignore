@@ -1,0 +1,6 @@
+/thought_logs/*
+!/thought_logs/.gitkeep
+/.learning-harness.local.md
+/.claude/settings.local.json
+/.cursor/.exit-pending
+.DS_Store
